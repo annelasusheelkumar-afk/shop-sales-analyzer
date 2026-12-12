@@ -33,6 +33,9 @@ Best product: sugar (500)
 Low margin products: ['oil', 'chocolates', 'munch']
 ```
 
+## Note
+The sample data is for testing. Replace it with a shop's real sales.
+
 ## What I learned
 - I learned to ...
 - A mistake I made was ...
