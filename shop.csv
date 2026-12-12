@@ -1,0 +1,11 @@
+product,unit,quantity_sold,cost_price,selling_price
+rice,1kg,20,75,85
+dal,1kg,15,120,140
+sugar,1kg,25,60,80
+ata,1kg,18,40,60
+oil,1kg,10,360,400
+biscuits,2 packets,30,70,80
+chocolates,1 packet,40,90,100
+munch,1 box,12,180,200
+chips,12 pieces,35,50,60
+tea,12 box,8,100,120
