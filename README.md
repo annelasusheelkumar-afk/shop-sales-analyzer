@@ -13,6 +13,7 @@ which products earn the most profit or which have a very low margin.
 - Finds the most profitable product
 - Lists low-margin products (margin of 10% or less)
 - Saves a report to shop_report.txt
+- Calculates return on cost and finds the best-return product
 
 ## Input format
 ```
@@ -37,6 +38,7 @@ Low margin products: ['oil', 'chocolates', 'munch']
 The sample data is for testing. Replace it with a shop's real sales.
 
 ## What I learned
-- I learned to ...
-- A mistake I made was ...
-- Next I want to add ...
+-I learned to read a CSV file and calculate profit, totals and margins for each product.
+-I learned that < and <= give different results at exactly 10.
+-I learned that messy data, like 12 box in a number column, has to be cleaned before Python can calculate with it.
+-I learned that different measures answer different questions: sugar earns the most profit, but ata gives the best return on money spent.
