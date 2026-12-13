@@ -38,7 +38,8 @@ Low margin products: ['oil', 'chocolates', 'munch']
 The sample data is for testing. Replace it with a shop's real sales.
 
 ## What I learned
--I learned to read a CSV file and calculate profit, totals and margins for each product.
--I learned that < and <= give different results at exactly 10.
--I learned that messy data, like 12 box in a number column, has to be cleaned before Python can calculate with it.
--I learned that different measures answer different questions: sugar earns the most profit, but ata gives the best return on money spent.
+
+- I learned to read a CSV file and calculate profit, totals and margins.
+- I learned that `<` and `<=` give different results at exactly 10.
+- A mistake I made was putting lines outside the loop.
+- Next I want to add error handling and sorting.
