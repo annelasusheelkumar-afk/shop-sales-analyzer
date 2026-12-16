@@ -1,0 +1,5 @@
+Total sales: 22740
+Total profit: 3210
+Best product: sugar (500)
+Low margin products: ['oil', 'chocolates', 'munch']
+Best return on cost: ata (50.0%)
