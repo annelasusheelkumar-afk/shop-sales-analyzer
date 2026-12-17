@@ -44,6 +44,14 @@ def analyze_shop(filename):
   print("Total sales:", total_sales)
   print("Total profit:", total_profit)
   file.close()
+  
+    with open("shop_report.txt", "w") as out:
+    out.write("Total sales: " + str(total_sales) + "\n")
+    out.write("Total profit: " + str(total_profit) + "\n")
+    out.write("Best product: " + best_product + " (" + str(best_profit) + ")\n")
+    out.write("Low margin products: " + str(low_margin) + "\n")
+    out.write("Best return on cost: " + best_return_product + " (" + str(round(best_return, 1)) + "%)\n")
+  
   return total_sales, total_profit, best_product, low_margin, best_profit, best_return, best_return_product
 
 total_sales, total_profit, best_product, low_margin, best_profit, best_return, best_return_product = analyze_shop("shop.csv")
